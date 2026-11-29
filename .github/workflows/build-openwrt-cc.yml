@@ -182,6 +182,7 @@ jobs:
       run: |
         cd openwrt
         git clone https://github.com/w9315273/luci-app-adguardhome feeds/luci/applications/luci-app-adguardhome-tk
+        git clone https://github.com/w9315273/openwrt-traffic-stats feeds/luci/applications/luci-app-traffic-stats
         git clone https://github.com/liwenjie119/luci-app-v2ray-server feeds/luci/applications/luci-app-v2ray-server
         git clone https://github.com/liwenjie119/luci-app-watchdog package/luci-app-watchdog
         ./scripts/feeds update luci
